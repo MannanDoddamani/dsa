@@ -1,0 +1,23 @@
+#include <bits/stdc++.h>
+using namespace std;
+void pattern(int n){
+    for(int i = 1;i<=n;i++){
+        for(int j = 1;j<=n-i-1;j++){
+            cout<<" ";
+        }
+        char ch = 'A';
+        int point = (2*i+1)/2;
+        for(int j=1;j<=2*i-1;j++){
+            cout<< ch;
+            if(j<point) ch++;
+            else ch--;
+        }
+        cout << endl;
+    }
+}
+
+int main(){
+    int n;
+    cin >> n;
+    pattern(n);
+}
