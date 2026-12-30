@@ -12,6 +12,5 @@ void pattern(int n){
 int main(){
     int n;
     cin >> n;
-    pattern(n);
-    
+    pattern(n); 
 }
